@@ -55,13 +55,7 @@ Week2_Supervised_ML/
 ├── Task06_Logistic_Regression.ipynb
 ├── Task07_KNN_Classification.ipynb
 ├── Task08_Decision_Tree.ipynb
-│
-└── screenshots/
-    ├── Task05/
-    ├── Task06/
-    ├── Task07/
-    └── Task08/
-```
+
 
 ## Learning Approach
 
